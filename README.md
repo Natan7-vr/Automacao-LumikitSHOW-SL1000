@@ -14,7 +14,7 @@ A janela de carregamento foi projetada para que o usuário possa ter a certeza d
 
 É necessário ter instalado o Python e os apps LumikitSHOW, o FreeStyle e realizar a configuração da interface tanto no Art-Net quanto no LumikitSHOW conforme especificado no documento XXXX.txt.
 
-Após, deve ser baixado a pasta 'Automacao' e descompactada, movida para dentro da pasta do LumikitSHOW.
+Após, deve ser baixado os arquivos, colocados em uma nova pasta chamada 'Automacao', movida para dentro da pasta do LumikitSHOW.
 
 Após, verifique e altere as seguintes constantes, com seus corretos diretórios:
 
